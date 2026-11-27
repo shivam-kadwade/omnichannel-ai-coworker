@@ -1,6 +1,7 @@
 # Doppel: Omnichannel AI Coworker
 
 Firefox extension and Node.js orchestration backend for the AI Tinkerers hackathon.
+7ARYB4
 
 ## Phase 1: local setup
 
